@@ -33,24 +33,24 @@
 			answer: 0
 		},
 		{
-			question: "Which JavaScript keyword declares a block-scoped variable",
-			options: ["var", "let", "function", "const"],
+			question: "What year did HTML 1.0 Release",
+			options: ["1992", "1993", "1985", "1994"],
 			answer: 1
 		},
 		{
-			question: "What does the strict equality operator compare in JavaScript",
-			options: ["Only value", "Only type", "Value and type", "Memory location"],
+			question: "Why was HTML5 not made by W3C and by WHATWG instead",
+			options: ["Laziness", "Legal Issues", "Because basic HTML was no longer being supported in favor of XHTML", "W3C no longer was around"],
 			answer: 2
 		},
 		{
-			question: "Which CSS property changes text color",
-			options: ["font-size", "background-color", "color", "padding"],
+			question: "What is Flexbox used for",
+			options: ["Font Scaling", "Running out of wrong answer ideas", "It is a layout model used for arranging items", "Form Validation"],
 			answer: 2
 		},
 		{
-			question: "What does document.querySelector() return",
-			options: ["The first matching element", "The whole document", "A random element", "A CSS file"],
-			answer: 0
+			question: "What do HTML attributes do?",
+			options: ["Provide information on the element and define it's behavior", "Change appearance and functionality of element", "Change the size of text", "All of the Above"],
+			answer: 3
 		}
 	];
 
@@ -173,7 +173,7 @@
 			result.textContent = `Your score: ${score} out of ${questions.length} (${Math.round(score / questions.length * 100)}%).`;
 			const message = document.createElement("p");
 			message.textContent = score === questions.length
-				? "Excellent work—you answered every question correctly."
+				? "10/10? You clearly Cheated...kidding, Nice Work"
 				: score >= 7
 					? "Oh hey you got a passing score... you can do better."
 					: "Did you Study? Why not actually look over the material this time.";

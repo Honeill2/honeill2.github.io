@@ -245,3 +245,139 @@ footer p {
 		scroll-behavior: auto;
 	}
 }
+
+@media (max-width: 900px) {
+	main,
+	article,
+	section {
+		max-width: 100%;
+	}
+
+	article,
+	.article {
+		display: block;
+	}
+
+	nav {
+		align-items: center;
+	}
+
+	img,
+	picture,
+	video,
+	figure {
+		max-width: 100%;
+	}
+
+	figure {
+		margin-inline: 0;
+	}
+
+	.table-wrap,
+	.table-container,
+	article div[style*="overflow"] {
+		width: 100%;
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	table {
+		min-width: 560px;
+	}
+}
+
+@media (max-width: 600px) {
+	body {
+		overflow-x: hidden;
+	}
+
+	main,
+	article,
+	section,
+	.quiz,
+	form {
+		width: 100%;
+	}
+
+	main {
+		font-size: 0.96rem;
+	}
+
+	nav {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 0.25rem;
+	}
+
+	nav a {
+		min-height: 44px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	img,
+	picture,
+	video,
+	figure,
+	figure img,
+	article img {
+		width: 100%;
+		max-width: 100%;
+		height: auto;
+	}
+
+	.table-wrap,
+	.table-container,
+	article div[style*="overflow"] {
+		display: block;
+		max-width: 100%;
+	}
+
+	table {
+		display: block;
+		min-width: 480px;
+		overflow-x: auto;
+	}
+
+	form,
+	.quiz,
+	.quiz-form,
+	.question,
+	fieldset {
+		min-width: 0;
+	}
+
+	form,
+	.quiz-form {
+		margin-inline: 0;
+	}
+
+	fieldset {
+		margin-inline: 0;
+		padding: 0.75rem;
+	}
+
+	input,
+	textarea,
+	select,
+	button,
+	input[type="submit"],
+	input[type="button"],
+	input[type="reset"] {
+		width: 100%;
+		max-width: 100%;
+		min-height: 44px;
+		font-size: 1rem;
+	}
+
+	input[type="radio"],
+	input[type="checkbox"] {
+		width: 1.25rem;
+		min-height: 1.25rem;
+	}
+
+	label {
+		display: block;
+	}
+}
